@@ -1,0 +1,15 @@
+body{
+    background-color: rgb(86, 119, 129);
+}
+#header{
+    height: 800px;
+    background-image: url('anime-bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.blog{
+    background-color: rgb(134, 113, 84);
+    width: 400px;
+    margin: 60px;
+    box-shadow: 20px 30px 60px;
+}
